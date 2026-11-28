@@ -1,4 +1,9 @@
 {
+  "galyssiane": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
+    "live": true,
+    "game": "Snackrifice"
+  },
   "calo_vt": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f8cd62f6-4e9c-473b-a05c-fcd9d51114dd-profile_image-300x300.png",
     "live": false
@@ -25,10 +30,5 @@
     "live": true,
     "game": "Maquette"
   },
-  "galyssiane": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
-    "live": true,
-    "game": "Just Chatting"
-  },
-  "_updated_at": "2026-11-28T14:54:20.163Z"
+  "_updated_at": "2026-11-28T15:04:13.849Z"
 }
