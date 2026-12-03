@@ -1,4 +1,8 @@
 {
+  "galyssiane": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
+    "live": false
+  },
   "calo_vt": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f8cd62f6-4e9c-473b-a05c-fcd9d51114dd-profile_image-300x300.png",
     "live": false
@@ -9,11 +13,7 @@
   },
   "aulit42369": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png",
-    "live": true,
-    "game": "VALORANT",
-    "title": "On essaie de remonter en silver après la descente aux enfers",
-    "startedAt": "2026-12-03T19:51:50Z",
-    "gameArt": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg",
+    "live": false,
     "followers": 199
   },
   "hagosan": {
@@ -29,9 +29,5 @@
     "live": true,
     "game": "Dressmaker (2026)"
   },
-  "galyssiane": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
-    "live": false
-  },
-  "_updated_at": "2026-12-03T23:14:05.092Z"
+  "_updated_at": "2026-12-03T23:24:03.786Z"
 }
