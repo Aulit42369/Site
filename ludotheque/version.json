@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
-  "date": "2026-12-05T11:06:31.455Z",
-  "notes": "Famille Steam : un jeu remboursé ne revient plus dans la collection",
-  "sha256": "0ce5c367f7069fa5ae795c026087220dbfdf5c8aec566d7650b9fb6f281c5c74",
-  "taille": 42433635,
-  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.2.zip",
-  "signature": "LN4HiP2qwggpwX7Hfw/77kKc6T7w4SHtAfFY6dWik1Qqm7evGSmfb7474PCLAJj6ND+PwtRL3YLfSRHYoDuaCw=="
+  "version": "1.8.3",
+  "date": "2026-12-05T11:13:12.118Z",
+  "notes": "Steam : tous tes jeux possédés sont relus (des jeux récents manquaient)",
+  "sha256": "cc4978f4cbf69dce090abf2b228cf559c246613187b88a35aa02673994210b54",
+  "taille": 42433743,
+  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.3.zip",
+  "signature": "CIbXeRkEs9JSZ5wU9PuQmXhFz7XEk4c8bvDW5rtGU141tWoFkLQnWzBDY1c5YZgvArvATkL6Pq/bXEGW6DDZCw=="
 }
