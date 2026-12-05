@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "date": "2026-12-05T10:55:21.418Z",
-  "notes": "Famille Steam : un jeu remboursé n'apparaît plus comme partagé par la famille",
-  "sha256": "ecd7ae6c4d0482488dbda379a3ae42da6d3ab0d053683770f3a903960dcf92f4",
-  "taille": 42433572,
-  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.1.zip",
-  "signature": "0HtEaS8shDCwiULYen64IK6+T+4EWSyxLg8AzJE2BCBiOWcg+dA97X77/mg4xNrRsvQPsCXKHCfIwEwOCA3CBA=="
+  "version": "1.8.2",
+  "date": "2026-12-05T11:06:31.455Z",
+  "notes": "Famille Steam : un jeu remboursé ne revient plus dans la collection",
+  "sha256": "0ce5c367f7069fa5ae795c026087220dbfdf5c8aec566d7650b9fb6f281c5c74",
+  "taille": 42433635,
+  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.2.zip",
+  "signature": "LN4HiP2qwggpwX7Hfw/77kKc6T7w4SHtAfFY6dWik1Qqm7evGSmfb7474PCLAJj6ND+PwtRL3YLfSRHYoDuaCw=="
 }
