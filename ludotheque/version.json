@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "date": "2026-11-25T14:46:51.893Z",
-  "notes": "Acces protege, cle Steam chiffree, vraie desinstallation, jeux administrateur",
-  "sha256": "7e6d7cac573a27bfacf82a867069e826e2ab0baa3efce2a1a1b0db7756d2bdf4",
-  "taille": 42433092,
-  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.0.zip",
-  "signature": "s9yS5fdjZkOrT5Ewe5RYjWSUqQzrlO0AGFJUZodk2YCrkjuhYKXdzLrO1bYyPpyYLXocnFZvLc9C9SNZ6qzGBA=="
+  "version": "1.8.1",
+  "date": "2026-12-05T10:55:21.418Z",
+  "notes": "Famille Steam : un jeu remboursé n'apparaît plus comme partagé par la famille",
+  "sha256": "ecd7ae6c4d0482488dbda379a3ae42da6d3ab0d053683770f3a903960dcf92f4",
+  "taille": 42433572,
+  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.1.zip",
+  "signature": "0HtEaS8shDCwiULYen64IK6+T+4EWSyxLg8AzJE2BCBiOWcg+dA97X77/mg4xNrRsvQPsCXKHCfIwEwOCA3CBA=="
 }
