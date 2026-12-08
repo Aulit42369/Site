@@ -82,7 +82,7 @@ const ecrire = (f, v) => fs.writeFileSync(path.join(ROOT, 'data', f), JSON.strin
     // 39d : accord « 1 victoire » / « 2 victoires »
     p = await browser.newPage();
     p.on('pageerror', (e) => errs.push('escape : ' + e.message));
-    await p.route('https://escape-fragments.onrender.com/**', (r) => r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: 'application/json',
+    await p.route('https://escape.aulit42369.fr/**', (r) => r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: 'application/json',
       body: JSON.stringify({ top: [{ display: 'A', points: 9, victoires: 2 }, { display: 'B', points: 5, victoires: 1 }] }) }));
     await p.goto(BASE + '/escape-fragments.html');
     await p.waitForTimeout(800);
