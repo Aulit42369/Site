@@ -1,9 +1,9 @@
 {
-  "version": "1.0.9",
-  "date": "2026-11-18T17:49:38.662Z",
-  "notes": "nouvelle Boussole (quel jeu streamer ce soir, onglet Stats + Accueil).",
-  "sha256": "b0f968fa19200cf7dd8dcff1caea49b40f01da1f8884a5c667c3af9555b2e3ec",
-  "taille": 622219,
-  "url": "https://aulit42369.fr/Site/regie/regie-maj-1.0.9.zip",
-  "signature": "AlaTGf9P3J3yXZvEQQxNdTa7kVCCRrkmk/WoQm88a0H/kgqazOfCAI8AtbmH03fz3NzddhDn5azulPWI0FilDA=="
+  "version": "1.0.10",
+  "date": "2026-12-08T17:44:23.849Z",
+  "notes": "Réorganisation de l'affichage\nAjout d'une partie partenariat pour incrémentation dans verlan et en panneau \nAjout d'un Overlay Minuteur fonctionnant avec le minuteur et les changements de scène à la fin de celui-ci",
+  "sha256": "8aa543f71b4348fd33d38c0a26ddf3528576e973f95f77bb51f6e73d69885c48",
+  "taille": 666146,
+  "url": "https://aulit42369.fr/Site/regie/regie-maj-1.0.10.zip",
+  "signature": "7FHZwUoyzkVaapukcfrJJRgstqvOOzLZFElYGQj7x5mKTfiDsrKPV6N5PpXG4xfhwAox4d3UcwZZh/vv7/uDBA=="
 }
