@@ -70,7 +70,11 @@ const PNG1 = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQV
 
   // animations en boucle : en pause hors de l'écran, actives à l'écran
   const p = await nouvelle(1440);
-  await p.goto(BASE + '/coulisses.html'); await p.waitForTimeout(800);
+  await p.goto(BASE + '/coulisses.html');
+  // tuiles repliées depuis le 08/12 : on les déplie toutes pour retrouver les schémas animés
+  await p.evaluate(() => { document.querySelectorAll('.cc-grille .project-block').forEach((b) => b.classList.add('ouvert')); scrollTo(0, 0); });
+  await p.evaluate(() => new Promise((ok) => requestAnimationFrame(() => { window.surveillerAnimations(); ok(); })));
+  await p.waitForTimeout(800);
   const etat = () => p.evaluate(() => {
     const vis = (el) => { const b = el.getBoundingClientRect(); return b.width > 0 && b.bottom > 0 && b.top < innerHeight; };
     const a = document.getAnimations().filter((x) => x.effect.getTiming().iterations === Infinity);

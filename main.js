@@ -550,10 +550,16 @@ gcRefresh();
 
 /* Fluidité (17/11) : les animations en boucle (décor, traits lumineux des Coulisses…) se mettent en pause quand
    leur élément sort de l'écran, et repartent quand il revient. Invisible pour le visiteur, moins de calcul au téléphone. */
+/* window.surveillerAnimations(racine) : à rappeler quand un contenu masqué apparaît (tuile dépliée des Coulisses, 08/12),
+   ses animations n'existaient pas au chargement. */
+window.surveillerAnimations = () => {};
 if ('IntersectionObserver' in window && document.getAnimations) {
-  const enBoucle = new Set(document.getAnimations()
-    .filter((a) => a.effect && a.effect.target && a.effect.getTiming().iterations === Infinity)
-    .map((a) => a.effect.target));
   const ioAnim = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('anim-pause', !e.isIntersecting)));
-  enBoucle.forEach((el) => ioAnim.observe(el));
+  const vus = new WeakSet();
+  window.surveillerAnimations = (racine = document) => {
+    racine.getAnimations({ subtree: true })
+      .filter((a) => a.effect && a.effect.target && a.effect.getTiming().iterations === Infinity)
+      .forEach((a) => { const el = a.effect.target; if (!vus.has(el)) { vus.add(el); ioAnim.observe(el); } });
+  };
+  window.surveillerAnimations();
 }

@@ -90,21 +90,19 @@ const ecrire = (f, v) => fs.writeFileSync(path.join(ROOT, 'data', f), JSON.strin
     check('escape : « 1 victoire » et « 2 victoires »', podium.includes('1 victoire') && !podium.includes('1 victoires') && podium.includes('2 victoires'));
     await p.close();
 
-    // 48 : sommaire collant des Coulisses sur téléphone
+    // 48 (remplacé le 08/12 : le sommaire collant a cédé la place aux tuiles repliées, la page tient en 4 écrans au téléphone)
     p = await ouvrir('/coulisses.html', 390);
-    check('coulisses : bouton « Sommaire » caché en haut de page', !(await p.isVisible('.toc-bouton')));
-    await p.evaluate(() => window.scrollTo(0, 3000));
+    const hTel = await p.evaluate(() => document.documentElement.scrollHeight);
+    check('coulisses : page courte au téléphone (tuiles repliées, < 6 écrans)', hTel < 844 * 6);
+    check('coulisses : 4 rubriques, 23 tuiles repliées', await p.locator('.cc-groupe').count() === 4 && await p.locator('.cc-grille .project-block:not(.ouvert)').count() === 23);
+    check('coulisses : repliée, une tuile ne montre ni texte ni schéma', !(await p.locator('.project-block').first().locator('.project-desc').isVisible()) && !(await p.locator('.project-block').first().locator('.project-visuals').isVisible()));
+    await p.locator('.cc-plus').first().click();
     await p.waitForTimeout(300);
-    check('coulisses : bouton « Sommaire » visible après défilement', await p.isVisible('.toc-bouton'));
-    await p.click('.toc-bouton');
-    check('coulisses : le panneau liste les 23 projets', await p.locator('#tocPanneau a').count() === 23 && await p.isVisible('#tocPanneau'));
-    await p.keyboard.press('Escape');
-    check('coulisses : Échap ferme le panneau', !(await p.isVisible('#tocPanneau')));
-    await p.close();
-    p = await ouvrir('/coulisses.html');
-    await p.evaluate(() => window.scrollTo(0, 3000));
-    await p.waitForTimeout(300);
-    check('coulisses : pas de bouton « Sommaire » sur ordinateur', !(await p.isVisible('.toc-bouton')));
+    const premier = p.locator('.project-block').first();
+    check('coulisses : un clic déplie le projet (texte, schéma, bouton « Replier »)', await premier.locator('.project-desc').isVisible() && await premier.locator('.project-visuals').isVisible() && (await premier.locator('.cc-plus').getAttribute('aria-expanded')) === 'true');
+    await premier.locator('.cc-plus').click();
+    check('coulisses : « Replier » le referme', !(await premier.locator('.project-desc').isVisible()));
+    check('coulisses : pas d\'ancien sommaire', await p.locator('.coulisses-toc, .toc-bouton').count() === 0);
     await p.close();
 
     check('aucune erreur JavaScript', errs.length === 0);

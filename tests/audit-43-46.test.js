@@ -99,6 +99,8 @@ const dateLocale = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padSt
     await p.close();
     for (const page of ['/', '/planning.html', '/streamers.html', '/coulisses.html', '/contact.html']) {
       p = await ouvrir(page);
+      // Coulisses : les boutons sont dans les tuiles repliées (08/12), on les déplie pour les mesurer
+      await p.evaluate(() => document.querySelectorAll('.cc-grille .project-block').forEach((b) => b.classList.add('ouvert')));
       const hauteurs = await p.$$eval('.btn, .sw-btn', (els) => els.filter((e) => e.offsetParent).map((e) => Math.round(e.getBoundingClientRect().height)));
       check(`boutons de ${page} : 48 px`, hauteurs.length > 0 && hauteurs.every((h) => h === 48));
       await p.close();
