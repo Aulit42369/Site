@@ -4,7 +4,7 @@
    Le serveur est hébergé sur une offre gratuite qui se met en veille :
    le premier chargement peut prendre jusqu'à une minute, on le dit.
    ================================================================ */
-const EF_DEFAULT_SERVER = 'https://escape-fragments.onrender.com';
+const EF_DEFAULT_SERVER = 'https://escape.aulit42369.fr';
 const efBox = document.getElementById('efBox');
 const efMsg = document.getElementById('efMsg');
 const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
