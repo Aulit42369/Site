@@ -1,5 +1,10 @@
 [
   {
+    "game": "Expand TD",
+    "date": "2026-12-10",
+    "art": "https://static-cdn.jtvnw.net/ttv-boxart/679917156_IGDB-144x192.jpg"
+  },
+  {
     "game": "Mithril",
     "date": "2026-12-07",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/729213715_IGDB-144x192.jpg"
@@ -33,10 +38,5 @@
     "game": "Project P.I.T.T.",
     "date": "2026-11-12",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/698700926_IGDB-144x192.jpg"
-  },
-  {
-    "game": "Brotato",
-    "date": "2026-11-09",
-    "art": "https://static-cdn.jtvnw.net/ttv-boxart/743214338_IGDB-144x192.jpg"
   }
 ]
