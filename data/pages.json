@@ -3,7 +3,14 @@
   "texts": {
     "index.ticker": "Multigaming · jeu coop · entre potes | !discord pour rejoindre la commu |  On teste, on rage, on rigole, on troll les copains | Planning à jour sur la page Planning",
     "index.vivant.prochain": "Prochain live programmé",
-    "escape.play": "Jouer"
+    "escape.play": "Jouer",
+    "partenaires.mois": "novembre",
+    "partenaires.maj": "Mis à jour le 10 décembre 2026",
+    "partenaires.s1": "9",
+    "partenaires.s2": "70",
+    "partenaires.s2d": "16 soirées",
+    "partenaires.s3": "À venir",
+    "partenaires.s4": "VALORANT\nOnce Human\nDice Hoarder"
   },
   "extraProjects": []
 }
