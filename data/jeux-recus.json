@@ -49,6 +49,21 @@
           "minutes": 0
         }
       ]
+    },
+    {
+      "id": "mithril",
+      "nom": "Mithril",
+      "lives": [
+        {
+          "date": "2026-12-07",
+          "minutes": 789,
+          "vod": "2951954298",
+          "t": 23
+        }
+      ],
+      "steam": 5053270,
+      "clip": "https://www.twitch.tv/aulit42369/clip/AgreeableEnergeticSandwichDoubleRainbow-m_KUyX3qllkyCJS3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053270/3efed093fc491aad24e460d0bcb16c91bbb8f4e1/header.jpg"
     }
   ]
 }
