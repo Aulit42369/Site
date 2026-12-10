@@ -239,7 +239,7 @@ h1 + p.lead, .eyebrow + h1 + p.lead { margin-top: 14px; }
 .site-footer .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .site-footer .brand { font-family: 'Orbitron', sans-serif; font-size: 0.78rem; letter-spacing: 0.25em; color: var(--dim); }
 .site-footer .socials { display: flex; gap: 14px; }
-.site-footer .footer-nav { display: flex; gap: 18px; }
+.site-footer .footer-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .site-footer .footer-nav a { font-family: 'Rajdhani', sans-serif; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white); }
 .site-footer .footer-nav a:hover { color: var(--cyan); }
 .site-footer .socials a { font-size: 0.85rem; color: var(--muted); font-weight: 700; }

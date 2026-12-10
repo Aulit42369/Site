@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Télécharger les données du serveur
         run: |
-          for f in streamers clips planning planning-exceptions apropos pages custom-pages games site; do
+          for f in streamers clips planning planning-exceptions apropos pages custom-pages games site jeux-recus; do
             curl -fsS -m 20 "https://aulit42369.fr/Site/data/$f.json?copie=$(date +%s)" -o "/tmp/$f.json"
             node -e "JSON.parse(require('fs').readFileSync('/tmp/$f.json','utf8'))" # jamais un fichier cassé
             cp "/tmp/$f.json" "data/$f.json"

@@ -311,6 +311,7 @@ input[type=checkbox] { accent-color: var(--cyan); }
       <button data-tab="textes">Textes des pages</button>
       <button data-tab="pages">Pages</button>
       <button data-tab="jeux">Jeux</button>
+      <button data-tab="jeuxrecus">Jeux reçus</button>
       <button data-tab="site">Liens &amp; annonce</button>
       <button data-tab="passeports">Passeports</button>
       <button data-tab="sante">Santé du site</button>
@@ -410,6 +411,13 @@ input[type=checkbox] { accent-color: var(--cyan); }
       <div id="jeuxEditor"></div>
       <button type="button" class="ap-add" id="addJeuBtn">+ Ajouter un jeu</button>
       <div style="margin-top:14px;"><button class="btn btn-primary" id="saveJeuxBtn">Enregistrer les jeux</button></div>
+    </div>
+
+    <div id="jeuxrecusPanel" class="admin-panel" style="display:none;">
+      <p class="admin-note">La page <a href="jeux-recus.html" target="_blank" rel="noopener">Jeux testés</a> : les jeux reçus (Keymailer) joués en live. L’Agence Aulit ajoute la carte et le live toute seule après chaque live (jeu de la liste des clés reçues, au moins 10 minutes dans la catégorie Twitch). Ici, tu peux ajouter une phrase d’avis, le meilleur clip (montré quand la rediffusion Twitch a disparu, au bout de 14 jours), la page Instant Gaming, masquer une carte, ou ajouter un jeu à la main.</p>
+      <div id="jeuxRecusEditor"></div>
+      <button type="button" class="ap-add" id="addJeuRecuBtn">+ Ajouter un jeu à la main</button>
+      <div style="margin-top:14px;"><button class="btn btn-primary" id="saveJeuxRecusBtn">Enregistrer les jeux reçus</button></div>
     </div>
 
     <div id="sitePanel" class="admin-panel" style="display:none;">
@@ -521,6 +529,7 @@ input[type=checkbox] { accent-color: var(--cyan); }
 <script src="admin/historique.js?v=bc9cbba4"></script>
 <script src="admin/pages.js?v=e34848d0"></script>
 <script src="admin/jeux.js?v=fb1d1eca"></script>
+<script src="admin/jeux-recus.js"></script>
 <script src="admin.js?v=d208731a"></script>
 </body>
 </html>

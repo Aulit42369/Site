@@ -90,6 +90,15 @@ const SCHEMAS = {
       check(['jouable', 'bientot'].includes(g.status), f, `jeu "${g.name}" : statut invalide`);
     });
   } },
+  'jeux-recus.json': { fn(d, f) {
+    check(isObj(d) && Array.isArray(d.jeux), f, 'doit contenir "jeux" (tableau)'); version(d, f);
+    ((isObj(d) && d.jeux) || []).forEach((j, i) => {
+      check(isObj(j) && isStr(j.nom) && j.nom.trim() && Array.isArray(j.lives), f, `jeu reçu #${i + 1} : nom ou lives manquants`);
+      if (!isObj(j)) return;
+      ['instantGaming', 'clip', 'image'].forEach((k) => check(!j[k] || https(j[k]), f, `jeu reçu "${j.nom}" : "${k}" doit commencer par https://`));
+      (Array.isArray(j.lives) ? j.lives : []).forEach((l) => check(isObj(l) && date(l.date), f, `jeu reçu "${j.nom}" : date de live AAAA-MM-JJ attendue`));
+    });
+  } },
   'custom-pages.json': { fn(d, f) {
     check(isObj(d) && Array.isArray(d.pages), f, 'doit contenir "pages" (tableau)'); version(d, f);
     const seen = new Set();

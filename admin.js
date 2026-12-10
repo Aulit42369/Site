@@ -7,10 +7,10 @@
    ================================================================ */
 
 /* ── Confort : modifications non enregistrées, Ctrl+S, jeton ── */
-const SAVE_BUTTON_BY_TAB = { planning: ['savePlanningBtn', 'saveExceptionsBtn'], apropos: ['saveAproposBtn'], textes: ['saveTextesBtn'], pages: ['savePagesBtn'], jeux: ['saveJeuxBtn'], site: ['saveSiteBtn'] };
+const SAVE_BUTTON_BY_TAB = { planning: ['savePlanningBtn', 'saveExceptionsBtn'], apropos: ['saveAproposBtn'], textes: ['saveTextesBtn'], pages: ['savePagesBtn'], jeux: ['saveJeuxBtn'], jeuxrecus: ['saveJeuxRecusBtn'], site: ['saveSiteBtn'] };
 const DIRTY_AREAS = [
   ['planningList', 'planning'], ['exceptionsEditor', 'planning-exceptions'], ['aproposEditor', 'apropos'],
-  ['textesEditor', 'pages'], ['extraEditor', 'pages'], ['siteEditor', 'site'], ['pagesEditor', 'custom-pages'], ['jeuxEditor', 'games'],
+  ['textesEditor', 'pages'], ['extraEditor', 'pages'], ['siteEditor', 'site'], ['pagesEditor', 'custom-pages'], ['jeuxEditor', 'games'], ['jeuxRecusEditor', 'jeux-recus'],
 ];
 DIRTY_AREAS.forEach(([id, key]) => {
   const el = document.getElementById(id);
@@ -43,6 +43,7 @@ function downloadBackup() {
     site: siteState.data,
     custom_pages: customCol.data,
     games: gamesCol.data,
+    jeux_recus: jeuxRecusCol.data,
     pages: { texts: pagesState.data.texts, extraProjects: pagesState.data.extraProjects },
   };
   const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
@@ -58,7 +59,7 @@ function downloadBackup() {
 document.getElementById('backupBtn').addEventListener('click', downloadBackup);
 
 /* ── Onglets ── */
-const TAB_NAMES = ['streamers', 'clips', 'planning', 'apropos', 'textes', 'pages', 'jeux', 'site', 'passeports', 'sante', 'historique', 'aide'];
+const TAB_NAMES = ['streamers', 'clips', 'planning', 'apropos', 'textes', 'pages', 'jeux', 'jeuxrecus', 'site', 'passeports', 'sante', 'historique', 'aide'];
 document.querySelectorAll('.admin-tabs [data-tab]').forEach((btn) => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.admin-tabs [data-tab]').forEach((b) => b.classList.remove('active'));
@@ -149,6 +150,12 @@ async function loadAllContent() {
     renderJeuxEditor();
   } catch (e) {
     errors.push('Jeux : ' + e.message);
+  }
+  try {
+    await jeuxRecusCol.load();
+    renderJeuxRecusEditor();
+  } catch (e) {
+    errors.push('Jeux reçus : ' + e.message);
   }
   return errors;
 }

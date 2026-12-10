@@ -52,10 +52,26 @@
 }
 </script>
 <style>
-  .kit-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
-  .kit-stat { background: var(--surface2); border: 1px solid var(--line); border-radius: 12px; padding: 20px 18px; }
-  .kit-stat .n { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: var(--t-xl); color: var(--cyan); text-shadow: var(--glow-c); line-height: 1.1; }
-  .kit-stat .l { margin-top: 8px; color: var(--muted); font-size: var(--t-s); }
+  .km-tete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 20px; }
+  .km-tete h2 { margin: 0; }
+  .km-mesures { display: grid; grid-template-columns: repeat(4, 1fr); padding: 0; overflow: hidden; }
+  .km-mesure { padding: 26px 24px 22px; border-left: 1px solid rgba(255,255,255,.10); }
+  .km-mesure:first-child { border-left: 0; }
+  .km-n { font-family: var(--f-titre); font-weight: 800; font-style: italic; font-size: var(--t-xxl); line-height: 1; color: var(--white); letter-spacing: .01em; }
+  .km-n small { font-size: var(--t-l); color: var(--muted); font-style: normal; margin-left: 4px; }
+  .km-mesure:first-child .km-n { color: var(--cyan); text-shadow: 0 0 18px rgba(46,230,224,.45); }
+  .km-l { margin-top: 10px; color: var(--white); font-size: var(--t-s); font-weight: 600; }
+  .km-d { margin-top: 2px; color: var(--muted); font-size: var(--t-xs); font-family: var(--f-mono); letter-spacing: .04em; }
+  .km-jeux { font-family: var(--f-titre); font-weight: 700; font-size: var(--t-l); line-height: 1.25; color: var(--white); text-transform: uppercase; }
+  .km-pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin-top: 16px; color: var(--muted); font-size: var(--t-s); }
+  .km-pied a { color: var(--cyan); }
+  @media (max-width: 860px) {
+    .km-mesures { grid-template-columns: 1fr 1fr; }
+    .km-mesure { padding: 20px 16px; }
+    .km-mesure:nth-child(3) { border-left: 0; }
+    .km-mesure:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.10); }
+    .km-n { font-size: var(--t-xl); }
+  }
   .kit-note { margin-top: 18px; color: var(--muted); font-size: var(--t-s); }
   .kit-note a, .kit-links a { color: var(--cyan); text-decoration: underline; text-underline-offset: 2px; }
   .kit-formats { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
@@ -107,18 +123,23 @@
     </div>
   </section>
 
-  <!-- Masqué tant qu’aucun chiffre n’est saisi dans l’admin (js/partenaires.js) -->
+  <!-- Idée 15 (maquette validée le 09/12/2026) : chiffres du mois écrits chaque début de mois par l'Agence Aulit
+       (clés partenaires.mois, .maj, .s1 à .s4, .s2d) ; masqué tant qu'aucun chiffre n'est saisi (js/partenaires.js) -->
   <section class="tight" id="kitAudience" hidden>
     <div class="container">
-      <h2 style="margin-bottom:24px;">Audience <em class="accent">moyenne</em></h2>
-      <div class="card v">
-        <div class="kit-stats">
-          <div class="kit-stat"><div class="n" data-edit="partenaires.s1" data-edit-label="Partenaires — chiffre 1 (heures de live)">À venir</div><div class="l" data-edit="partenaires.s1l" data-edit-label="Partenaires — légende 1">Heures de live par mois</div></div>
-          <div class="kit-stat"><div class="n" data-edit="partenaires.s2" data-edit-label="Partenaires — chiffre 2 (spectateurs moyens)">À venir</div><div class="l" data-edit="partenaires.s2l" data-edit-label="Partenaires — légende 2">Spectateurs moyens en direct</div></div>
-          <div class="kit-stat"><div class="n" data-edit="partenaires.s3" data-edit-label="Partenaires — chiffre 3 (pic)">À venir</div><div class="l" data-edit="partenaires.s3l" data-edit-label="Partenaires — légende 3">Pic de spectateurs du mois</div></div>
-          <div class="kit-stat"><div class="n" data-edit="partenaires.s4" data-edit-label="Partenaires — chiffre 4 (catégories)">À venir</div><div class="l" data-edit="partenaires.s4l" data-edit-label="Partenaires — légende 4">Catégories les plus jouées</div></div>
-        </div>
-        <p class="kit-note" data-edit="partenaires.source" data-edit-label="Partenaires — mention de source">Chiffres tirés du bilan mensuel de la chaîne (relevés Twitch pendant les lives). Ils sont publiés dès le premier bilan complet, puis mis à jour chaque mois.</p>
+      <div class="km-tete">
+        <h2>Le mois de <em class="accent" data-edit="partenaires.mois" data-edit-label="Partenaires — mois des chiffres">novembre</em></h2>
+        <span class="etiquette etiquette--accent" data-edit="partenaires.maj" data-edit-label="Partenaires — date de mise à jour">Mis à jour chaque début de mois</span>
+      </div>
+      <div class="card km-mesures">
+        <div class="km-mesure"><div class="km-n kit-n" data-edit="partenaires.s1" data-edit-label="Partenaires — chiffre 1 (spectateurs en moyenne)">À venir</div><div class="km-l" data-edit="partenaires.s1l" data-edit-label="Partenaires — légende 1">Spectateurs en moyenne</div><div class="km-d" data-edit="partenaires.s1d" data-edit-label="Partenaires — précision 1">pendant les lives</div></div>
+        <div class="km-mesure"><div class="km-n"><span class="kit-n" data-edit="partenaires.s2" data-edit-label="Partenaires — chiffre 2 (heures de live)">À venir</span><small>h</small></div><div class="km-l" data-edit="partenaires.s2l" data-edit-label="Partenaires — légende 2">De live</div><div class="km-d" data-edit="partenaires.s2d" data-edit-label="Partenaires — précision 2 (soirées)">dans le mois</div></div>
+        <div class="km-mesure"><div class="km-n kit-n" data-edit="partenaires.s3" data-edit-label="Partenaires — chiffre 3 (vues des clips)">À venir</div><div class="km-l" data-edit="partenaires.s3l" data-edit-label="Partenaires — légende 3">Vues des clips</div><div class="km-d" data-edit="partenaires.s3d" data-edit-label="Partenaires — précision 3">clips créés dans le mois</div></div>
+        <div class="km-mesure"><div class="km-jeux" data-edit="partenaires.s4" data-edit-label="Partenaires — jeux les plus joués (un par ligne)">À venir</div><div class="km-l" data-edit="partenaires.s4l" data-edit-label="Partenaires — légende 4">Jeux les plus joués</div></div>
+      </div>
+      <div class="km-pied">
+        <span data-edit="partenaires.source" data-edit-label="Partenaires — mention de source">Chiffres arrondis, relevés sur Twitch pendant les lives. Mis à jour chaque début de mois.</span>
+        <a class="lien-action" href="jeux-recus.html">Les jeux reçus et ce que j’en ai fait →</a>
       </div>
     </div>
   </section>
@@ -163,7 +184,7 @@
 <footer class="site-footer">
   <div class="container">
     <div class="brand">AULIT42369 · TWITCH.TV &nbsp;·&nbsp; <span class="legal-links"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgu.html">CGU</a><button type="button" data-consent-open>Cookies</button></span></div>
-    <nav class="footer-nav" aria-label="Autres pages"><a href="passeport.html">Mon passeport</a><a href="partenaires.html">Partenaires</a><a href="contact.html">Contact</a></nav>
+    <nav class="footer-nav" aria-label="Autres pages"><a href="passeport.html">Mon passeport</a><a href="jeux-recus.html">Jeux testés</a><a href="partenaires.html">Partenaires</a><a href="contact.html">Contact</a></nav>
     <div class="socials">
       <a href="https://discord.com/invite/Amgaz5YNVg" target="_blank" rel="noopener">Discord</a>
       <a href="https://www.youtube.com/@Aulit42369" target="_blank" rel="noopener">YouTube</a>

@@ -68,6 +68,7 @@ const CORE_PAGES = [
   { file: 'partenaires.html', label: 'Partenaires', menu: false },
   { file: 'contact.html', label: 'Contact', menu: false },
   { file: 'passeport.html', label: 'Mon passeport', menu: false }, // 18/11 : passeport du viewer (service /Site/passeport-api/)
+  { file: 'jeux-recus.html', label: 'Jeux testés', menu: false }, // 10/12 : idée 8, jeux reçus (Keymailer) joués en live
   { file: 'mentions-legales.html', label: 'Mentions légales', menu: false, sitemap: false },
   { file: 'confidentialite.html', label: 'Confidentialité et cookies', menu: false, sitemap: false },
   { file: 'cgu.html', label: 'Conditions d’utilisation', menu: false, sitemap: false },

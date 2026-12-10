@@ -3,7 +3,7 @@
 const HIST_FILES = [
   ['streamers', 'Streamers'], ['clips', 'Clips'], ['planning', 'Planning (semaine type)'],
   ['planning-exceptions', 'Planning (changements ponctuels)'], ['apropos', 'À propos / FAQ'],
-  ['pages', 'Textes des pages'], ['custom-pages', 'Pages personnalisées'], ['games', 'Jeux'], ['site', 'Liens & annonce'],
+  ['pages', 'Textes des pages'], ['custom-pages', 'Pages personnalisées'], ['games', 'Jeux'], ['jeux-recus', 'Jeux reçus'], ['site', 'Liens & annonce'],
 ];
 document.getElementById('histFile').innerHTML = HIST_FILES.map(([v, l]) => `<option value="${v}">${escapeHtml(l)}</option>`).join('');
 async function loadHistory() {
