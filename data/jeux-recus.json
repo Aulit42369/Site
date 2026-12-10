@@ -2,18 +2,6 @@
   "schemaVersion": 1,
   "jeux": [
     {
-      "id": "mimic-busters",
-      "nom": "Mimic Busters",
-      "steam": 5167420,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167420/f31a1081de2e249389c83dd9b28b2d6a4a4d7188/header.jpg",
-      "lives": [
-        {
-          "date": "2026-11-07",
-          "minutes": 95
-        }
-      ]
-    },
-    {
       "id": "deep-rock-galactic",
       "nom": "Deep Rock Galactic",
       "steam": 548430,
