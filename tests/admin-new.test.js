@@ -91,7 +91,7 @@ const iso=(off)=>{const d=new Date();d.setDate(d.getDate()+off);return d.getFull
   // ---- Textes ----
   await page.click('[data-tab="textes"]'); await page.waitForTimeout(800);
   const groups = await page.locator('#textesEditor .tx-group').count();
-  check('14 page groups loaded (dont confidentialité, CGU, partenaires et jeux reçus)', groups===14);
+  check('15 page groups loaded (dont confidentialité, CGU, partenaires, jeux reçus et customs)', groups===15);
   await page.locator('#textesEditor .tx-group summary').first().click(); await page.locator('#textesEditor .tx-group summary').nth(7).click();
   const lead = page.locator('[data-tk="index.lead"]');
   const def = await lead.inputValue();
