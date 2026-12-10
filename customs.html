@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https:; frame-src https:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https:">
+<title>Soirées customs, classement de la communauté | Aulit42369</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Aperçu Discord / réseaux sociaux -->
+<meta property="og:title" content="Soirées customs, classement de la communauté | Aulit42369">
+<meta property="og:description" content="Le classement de la saison des soirées customs d’Aulit42369 (Valorant, Overwatch 2, Among Us, R.E.P.O., Fall Guys) et la prochaine soirée, avec inscription sur le Discord.">
+<meta property="og:url" content="https://aulit42369.fr/Site/customs.html">
+<link rel="canonical" href="https://aulit42369.fr/Site/customs.html">
+<meta property="og:image" content="https://aulit42369.fr/Site/og-image.jpg?v=13">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aulit42369, streamer Twitch francophone multigaming : jeux coop entre potes, planning des lives, clips et Discord">
+<meta property="og:site_name" content="Aulit42369">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00f5ff">
+<meta name="description" content="Le classement de la saison des soirées customs d’Aulit42369 (Valorant, Overwatch 2, Among Us, R.E.P.O., Fall Guys) et la prochaine soirée, avec inscription sur le Discord.">
+<link rel="preload" href="fonts/saira-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=2026111801">
+<link rel="stylesheet" href="style.min.css?v=7099bcb0">
+<style>
+  /* Idée 45 (maquette validée le 10/12/2026) : page hors menu, lien « Soirées customs » dans le pied de page. */
+  .cu-grille { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; align-items: start; }
+  .cu-tableau, .cu-prochaine { padding: 22px 24px; }
+  .cu-sur { margin: 0; font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .cu-tableau h2 { margin: 6px 0 0; }
+  .cu-onglets { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 12px; }
+  .cu-onglets button { min-height: 36px; padding: 0 14px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; background: transparent; color: var(--muted); font-family: var(--f-mono); font-size: var(--t-xs); text-transform: uppercase; cursor: pointer; }
+  .cu-onglets button:hover { color: var(--white); border-color: rgba(255,255,255,.4); }
+  .cu-onglets button[aria-pressed="true"] { background: var(--cyan); border-color: var(--cyan); color: #0b0813; }
+  .cu-table { width: 100%; border-collapse: collapse; font-size: var(--t-s); }
+  .cu-table th { padding: 8px; border-bottom: 1px solid rgba(255,255,255,.16); font-family: var(--f-mono); font-size: var(--t-xs); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: right; }
+  .cu-table td { padding: 11px 8px; border-bottom: 1px solid rgba(255,255,255,.08); text-align: right; font-variant-numeric: tabular-nums; }
+  .cu-table .g { text-align: left; }
+  .cu-table .rang { width: 44px; font-weight: 800; font-size: var(--t-m); color: var(--muted); }
+  .cu-table tr.p1 .rang { color: #ffcf5a; } .cu-table tr.p2 .rang { color: #d9d4ee; } .cu-table tr.p3 .rang { color: #e0a274; }
+  .cu-table .nom { color: var(--white); overflow-wrap: anywhere; }
+  .cu-table .jeux { color: var(--muted); font-size: var(--t-xs); }
+  .cu-table .pts { font-weight: 800; font-size: var(--t-m); color: var(--white); }
+  .cu-vide { margin: 18px 0 6px; color: var(--muted); }
+  .cu-prochaine .cu-sur { color: var(--magenta); }
+  .cu-prochaine h2 { margin: 6px 0 4px; font-size: var(--t-l); }
+  .cu-prochaine p { margin: 0 0 12px; }
+  .cu-prochaine code { color: var(--cyan); white-space: nowrap; }
+  .cu-regles { margin: 0 0 16px; padding-left: 18px; color: var(--muted); font-size: var(--t-s); }
+  .cu-regles li { margin-bottom: 5px; }
+  .cu-prochaine .btn { width: 100%; justify-content: center; text-align: center; }
+  .cu-archives { margin-top: 24px; }
+  .cu-archives details { padding: 14px 24px; }
+  .cu-archives details + details { margin-top: 10px; }
+  .cu-archives summary { cursor: pointer; color: var(--white); min-height: 28px; }
+  @media (max-width: 900px) { .cu-grille { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 560px) {
+    .cu-tableau, .cu-prochaine { padding: 18px 14px; }
+    .cu-table .jeux { display: none; }
+    .cu-table .rang { width: 26px; }
+    .cu-table th, .cu-table td { padding-left: 4px; padding-right: 4px; letter-spacing: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-left">
+      <a href="index.html" class="logo"><span class="dot"></span>AULIT42369</a>
+      <a href="index.html" class="live-banner" id="liveBanner"><span class="dot"></span><span class="label">En direct</span></a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="planning.html">Planning</a>
+      <a href="clips.html">Clips</a>
+      <a href="streamers.html">Streamers</a>
+      <a href="jeux.html">Jeux</a>
+      <a href="coulisses.html">Coulisses</a>
+      <a href="apropos.html">À propos</a>
+      <a href="escape-fragments.html">Escape Fragments</a>
+      <a href="https://discord.com/invite/Amgaz5YNVg" class="nav-discord" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="grid-bg">
+    <div class="container">
+      <div class="eyebrow" data-edit="customs.eyebrow" data-edit-label="Soirées customs — sur-titre">// Soirées customs</div>
+      <h1 class="h1-page">Classement des <em class="accent porteur">customs</em></h1>
+      <p class="lead" data-edit="customs.lead" data-edit-label="Soirées customs — introduction">Des parties privées avec la communauté, sur un jeu choisi à chaque soirée. Tout le monde marque des points, et le classement repart de zéro tous les trois mois.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container">
+      <div class="cu-grille">
+        <div class="card cu-tableau">
+          <p class="cu-sur" id="cuSaison">Saison en cours</p>
+          <h2>Le classement</h2>
+          <div class="cu-onglets" id="cuOnglets" role="group" aria-label="Classement par jeu" hidden></div>
+          <div id="cuTable" aria-live="polite"><p class="cu-vide">Chargement du classement…</p></div>
+        </div>
+        <aside class="card cu-prochaine" aria-labelledby="cuQuand">
+          <p class="cu-sur">Prochaine soirée</p>
+          <h2 id="cuQuand">Bientôt annoncée</h2>
+          <p id="cuQuoi">La date et le jeu sont annoncés sur le Discord.</p>
+          <p>Inscription sur le Discord avec <code>/custom inscription</code></p>
+          <ul class="cu-regles">
+            <li data-edit="customs.r1" data-edit-label="Soirées customs — règle 1">18 ans et plus</li>
+            <li data-edit="customs.r2" data-edit-label="Soirées customs — règle 2">Présence 1 pt, victoire 3 pts, quel que soit le jeu</li>
+            <li data-edit="customs.r3" data-edit-label="Soirées customs — règle 3">Victoire : ton équipe gagne ; à Among Us, ton camp gagne ; à Fall Guys, la couronne (seul ou en escouade) ; à R.E.P.O., l’escouade atteint le quota</li>
+            <li data-edit="customs.r4" data-edit-label="Soirées customs — règle 4">Among Us : un imposteur gagnant marque 2 pts de plus</li>
+          </ul>
+          <a class="btn btn-primary" href="https://discord.com/invite/Amgaz5YNVg" target="_blank" rel="noopener">Rejoindre le Discord</a>
+        </aside>
+      </div>
+      <div class="cu-archives" id="cuArchives"></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="brand">AULIT42369 · TWITCH.TV &nbsp;·&nbsp; <span class="legal-links"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgu.html">CGU</a><button type="button" data-consent-open>Cookies</button></span></div>
+    <nav class="footer-nav" aria-label="Autres pages"><a href="passeport.html">Mon passeport</a><a href="customs.html" aria-current="page">Soirées customs</a><a href="jeux-recus.html">Jeux testés</a><a href="partenaires.html">Partenaires</a><a href="contact.html">Contact</a></nav>
+    <div class="socials">
+      <a href="https://discord.com/invite/Amgaz5YNVg" target="_blank" rel="noopener">Discord</a>
+      <a href="https://www.youtube.com/@Aulit42369" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/aulit42369/?hl=fr" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</footer>
+<script src="main.min.js?v=a45b3bcc"></script>
+<script src="js/customs.js"></script>
+<script data-goatcounter="https://aulit42369.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.v4.js" crossorigin="anonymous"
+        integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"></script>
+</body>
+</html>
