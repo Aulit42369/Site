@@ -61,6 +61,10 @@ const jour = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 1
   await p.goto(BASE + '/partenaires.html'); await p.waitForTimeout(600);
   check('kit média : « Le mois de novembre » et 4 mesures', await p.locator('#kitAudience').isVisible() && (await p.locator('.km-tete h2').textContent()).includes('novembre') && await p.locator('.km-mesure').count() === 4);
   check('kit média : 70 h, 16 soirées, 3 jeux sur 3 lignes', (await p.locator('.km-mesure').nth(1).textContent()).includes('70h') && (await p.locator('.km-mesure').nth(1).textContent()).includes('16 soirées') && (await p.locator('.km-jeux').innerHTML()).split('<br>').length === 3);
+  await p.unroute('**/data/pages.json*');
+  await p.route('**/data/pages.json*', json({ schemaVersion: 1, texts: { 'partenaires.mois': 'novembre', 'partenaires.s1': '9', 'partenaires.s2': '70', 'partenaires.s3': 'À venir', 'partenaires.s4': 'VALORANT' } }));
+  await p.goto(BASE + '/partenaires.html'); await p.waitForTimeout(600);
+  check('kit média : une mesure sans chiffre est masquée', await p.locator('.km-mesure:visible').count() === 3 && !(await p.locator('#kitAudience').innerText()).includes('À venir'));
   check('kit média : lien vers les jeux reçus', await p.locator('.km-pied a[href="jeux-recus.html"]').count() === 1);
   await p.close();
 

@@ -158,6 +158,15 @@ async function fetchTwitchData(usernames, token) {
     } catch (err) {
       console.error('Echec /channels/followers :', err.message);
     }
+    /* 5 dernières rediffusions de ta chaîne (publiques sur Twitch) : l'Agence Aulit s'en sert pour
+       la page « Jeux testés » (la Régie ne relaie pas /helix/videos). Jamais bloquant. */
+    try {
+      const r = await fetch(`https://api.twitch.tv/helix/videos?user_id=${ownUser.id}&type=archive&first=5`, { headers });
+      if (r.ok) result[OWN_CHANNEL].rediffusions = (await r.json()).data.map((v) => ({ id: v.id, created_at: v.created_at, duration: v.duration }));
+      else console.error('Echec /videos : ' + r.status);
+    } catch (err) {
+      console.error('Echec /videos :', err.message);
+    }
   }
 
   return { result, brokenUsernames };

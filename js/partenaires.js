@@ -4,7 +4,8 @@
 window.pagesDataPromise.then(() => {
   const bloc = document.getElementById('kitAudience');
   if (!bloc) return;
-  const renseigne = [...bloc.querySelectorAll('.kit-n')]
-    .some((el) => !/^(à venir|-|—|)$/i.test(el.textContent.trim()));
-  bloc.hidden = !renseigne;
+  const chiffres = [...bloc.querySelectorAll('.kit-n')];
+  const vide = (el) => /^(à venir|-|—|)$/i.test(el.textContent.trim());
+  bloc.hidden = chiffres.every(vide);
+  chiffres.forEach((el) => { el.closest('.km-mesure').hidden = vide(el); }); // une mesure sans chiffre ne s'affiche pas
 });
