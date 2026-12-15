@@ -48,7 +48,8 @@
   },
   "hagosan": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec8488c3-09e4-4a21-b527-53a04251bda5-profile_image-300x300.png",
-    "live": false
+    "live": true,
+    "game": "Gently Packed"
   },
-  "_updated_at": "2026-12-15T08:34:08.868Z"
+  "_updated_at": "2026-12-15T08:44:08.865Z"
 }
