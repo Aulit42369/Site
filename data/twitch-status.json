@@ -12,16 +12,16 @@
   "aulit42369": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png",
     "live": true,
-    "game": "999 Seconds! Survivors",
-    "title": "On test des jeux",
+    "game": "VALORANT",
+    "title": "On prend des tetes et on reste nul",
     "startedAt": "2026-12-15T16:19:24Z",
-    "gameArt": "https://static-cdn.jtvnw.net/ttv-boxart/1677889227_IGDB-144x192.jpg",
+    "gameArt": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg",
     "followers": 200,
     "rediffusions": [
       {
         "id": "2959533345",
         "created_at": "2026-12-15T16:19:30Z",
-        "duration": "1h14m38s"
+        "duration": "1h24m38s"
       },
       {
         "id": "2954949424",
@@ -61,5 +61,5 @@
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
     "live": false
   },
-  "_updated_at": "2026-12-15T17:34:08.982Z"
+  "_updated_at": "2026-12-15T17:44:08.887Z"
 }

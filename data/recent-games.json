@@ -1,5 +1,10 @@
 [
   {
+    "game": "VALORANT",
+    "date": "2026-12-15",
+    "art": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
+  },
+  {
     "game": "999 Seconds! Survivors",
     "date": "2026-12-15",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/1677889227_IGDB-144x192.jpg"
@@ -8,11 +13,6 @@
     "game": "Ashen Swarm",
     "date": "2026-12-15",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/2143097918_IGDB-144x192.jpg"
-  },
-  {
-    "game": "VALORANT",
-    "date": "2026-12-10",
-    "art": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
   },
   {
     "game": "Expand TD",
