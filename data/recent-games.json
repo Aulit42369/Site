@@ -1,5 +1,10 @@
 [
   {
+    "game": "999 Seconds! Survivors",
+    "date": "2026-12-15",
+    "art": "https://static-cdn.jtvnw.net/ttv-boxart/1677889227_IGDB-144x192.jpg"
+  },
+  {
     "game": "Ashen Swarm",
     "date": "2026-12-15",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/2143097918_IGDB-144x192.jpg"
@@ -33,10 +38,5 @@
     "game": "StarRupture",
     "date": "2026-11-19",
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/2126767263_IGDB-144x192.jpg"
-  },
-  {
-    "game": "Dice Hoarder",
-    "date": "2026-11-14",
-    "art": "https://static-cdn.jtvnw.net/ttv-boxart/26103869_IGDB-144x192.jpg"
   }
 ]
