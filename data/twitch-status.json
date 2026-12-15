@@ -1,14 +1,4 @@
 {
-  "calo_vt": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f8cd62f6-4e9c-473b-a05c-fcd9d51114dd-profile_image-300x300.png",
-    "live": true,
-    "game": "Hollow Knight: Silksong"
-  },
-  "meyuuart": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a52798d1-1bd4-41b0-b109-b4756b348bfd-profile_image-300x300.png",
-    "live": true,
-    "game": "Art"
-  },
   "aulit42369": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png",
     "live": true,
@@ -21,7 +11,7 @@
       {
         "id": "2959533345",
         "created_at": "2026-12-15T16:19:30Z",
-        "duration": "1h24m38s"
+        "duration": "1h34m38s"
       },
       {
         "id": "2954949424",
@@ -61,5 +51,15 @@
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
     "live": false
   },
-  "_updated_at": "2026-12-15T17:44:08.887Z"
+  "calo_vt": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f8cd62f6-4e9c-473b-a05c-fcd9d51114dd-profile_image-300x300.png",
+    "live": true,
+    "game": "Hollow Knight: Silksong"
+  },
+  "meyuuart": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a52798d1-1bd4-41b0-b109-b4756b348bfd-profile_image-300x300.png",
+    "live": true,
+    "game": "Art"
+  },
+  "_updated_at": "2026-12-15T17:54:08.952Z"
 }
