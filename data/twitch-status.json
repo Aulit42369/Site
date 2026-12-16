@@ -1,12 +1,4 @@
 {
-  "aly0806": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png",
-    "live": false
-  },
-  "galyssiane": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
-    "live": false
-  },
   "calo_vt": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f8cd62f6-4e9c-473b-a05c-fcd9d51114dd-profile_image-300x300.png",
     "live": false
@@ -17,9 +9,18 @@
   },
   "aulit42369": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png",
-    "live": false,
+    "live": true,
+    "game": "Pave the Universe",
+    "title": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
+    "startedAt": "2026-12-16T10:00:30Z",
+    "gameArt": "https://static-cdn.jtvnw.net/ttv-boxart/1330903318_IGDB-144x192.jpg",
     "followers": 201,
     "rediffusions": [
+      {
+        "id": "2960236007",
+        "created_at": "2026-12-16T10:00:35Z",
+        "duration": "3m33s"
+      },
       {
         "id": "2959533345",
         "created_at": "2026-12-15T16:19:30Z",
@@ -39,11 +40,6 @@
         "id": "2950297751",
         "created_at": "2026-12-05T19:53:34Z",
         "duration": "4h10m10s"
-      },
-      {
-        "id": "2948248173",
-        "created_at": "2026-12-03T19:51:57Z",
-        "duration": "3h28m0s"
       }
     ]
   },
@@ -55,5 +51,13 @@
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ad980bb-1646-457c-897a-1d8694b05023-profile_image-300x300.png",
     "live": false
   },
-  "_updated_at": "2026-12-16T09:54:08.878Z"
+  "aly0806": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png",
+    "live": false
+  },
+  "galyssiane": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f1c037e-16a5-4a48-a01d-8d8a016dadc2-profile_image-300x300.jpeg",
+    "live": false
+  },
+  "_updated_at": "2026-12-16T10:04:08.947Z"
 }
