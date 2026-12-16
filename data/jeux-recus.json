@@ -67,6 +67,34 @@
       "steam": 4939920,
       "clip": "https://www.twitch.tv/aulit42369/clip/ProductiveAthleticAlbatrossTheTarFu-EjLP5NaWfOvmsvT1",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939920/f36b4b8ccb680041b98f3bf8994d7a13007a4f2c/header.jpg"
+    },
+    {
+      "id": "999-seconds-survivors",
+      "nom": "999 Seconds! Survivors",
+      "lives": [
+        {
+          "date": "2026-12-15",
+          "minutes": 26,
+          "vod": "2959533345",
+          "t": 3422
+        }
+      ],
+      "steam": 2645990,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645990/23b4bd108ac77dbd973494e834cd2139bdb54c69/header.jpg"
+    },
+    {
+      "id": "ashen-swarm",
+      "nom": "Ashen Swarm",
+      "lives": [
+        {
+          "date": "2026-12-15",
+          "minutes": 57,
+          "vod": "2959533345",
+          "t": 2
+        }
+      ],
+      "steam": 4303930,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303930/9a24863a239a475d0ceb612fb878869290b39e72/header.jpg"
     }
   ]
 }
