@@ -1,4 +1,8 @@
 {
+  "eiwen_": {
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ad980bb-1646-457c-897a-1d8694b05023-profile_image-300x300.png",
+    "live": false
+  },
   "aly0806": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png",
     "live": false
@@ -27,7 +31,7 @@
       {
         "id": "2960236007",
         "created_at": "2026-12-16T10:00:35Z",
-        "duration": "2h43m32s"
+        "duration": "2h53m33s"
       },
       {
         "id": "2959533345",
@@ -55,9 +59,5 @@
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec8488c3-09e4-4a21-b527-53a04251bda5-profile_image-300x300.png",
     "live": false
   },
-  "eiwen_": {
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ad980bb-1646-457c-897a-1d8694b05023-profile_image-300x300.png",
-    "live": false
-  },
-  "_updated_at": "2026-12-16T12:44:07.059Z"
+  "_updated_at": "2026-12-16T12:54:08.875Z"
 }
