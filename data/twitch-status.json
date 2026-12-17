@@ -53,7 +53,8 @@
   },
   "eiwen_": {
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ad980bb-1646-457c-897a-1d8694b05023-profile_image-300x300.png",
-    "live": false
+    "live": true,
+    "game": "Petit Planet"
   },
-  "_updated_at": "2026-12-17T08:44:08.811Z"
+  "_updated_at": "2026-12-17T08:54:08.834Z"
 }
