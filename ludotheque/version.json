@@ -1,9 +1,9 @@
 {
-  "version": "1.9.0",
-  "date": "2026-12-19T16:31:43.452Z",
-  "notes": "Étiquettes : crée les tiennes (À streamer, Entre potes…) et remplis-les en cliquant sur les jaquettes. Type de jeu trouvé d'après la description (Rangement, Survie, Gestion…), à corriger dans la fiche, avec « Ranger par type ». Toutes les étiquettes Steam, avec recherche. Barre du haut lisible en petite fenêtre.",
-  "sha256": "c7504b17939f582891d7944f11a88ad99c51b6d939f35db1b7a0a2994b5e6c43",
-  "taille": 42442801,
-  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.9.0.zip",
-  "signature": "k7b16wDRZrFLaTDbTgx5OByNLuMMDZKpAdVAPAfnTCRVAeChitUjI2QIEV8Lh0kIFY+fbIyKp42VGDrv9l8NDA=="
+  "version": "1.9.1",
+  "date": "2026-12-19T18:23:11.362Z",
+  "notes": "Tous tes jeux ont maintenant un type : Fortnite, VALORANT, Minecraft, GTA V, Control et une cinquantaine d'autres sont reconnus, avec leur description.",
+  "sha256": "ca12621e8d836b185e530372c14734528dde535dc4c191d3fe1ec774c4779dbe",
+  "taille": 42445074,
+  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.9.1.zip",
+  "signature": "+XJCNiw5ucjOizUUeiNpfpbbrIKoRQN+8i4AFxeoHD/RkOf5yjyd2RYZA45v5klZPTo7jqQ2F24oGpMGWgTAAQ=="
 }
