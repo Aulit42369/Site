@@ -1,9 +1,9 @@
 {
-  "version": "1.8.3",
-  "date": "2026-12-05T11:13:12.118Z",
-  "notes": "Steam : tous tes jeux possédés sont relus (des jeux récents manquaient)",
-  "sha256": "cc4978f4cbf69dce090abf2b228cf559c246613187b88a35aa02673994210b54",
-  "taille": 42433743,
-  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.8.3.zip",
-  "signature": "CIbXeRkEs9JSZ5wU9PuQmXhFz7XEk4c8bvDW5rtGU141tWoFkLQnWzBDY1c5YZgvArvATkL6Pq/bXEGW6DDZCw=="
+  "version": "1.9.0",
+  "date": "2026-12-19T16:31:43.452Z",
+  "notes": "Étiquettes : crée les tiennes (À streamer, Entre potes…) et remplis-les en cliquant sur les jaquettes. Type de jeu trouvé d'après la description (Rangement, Survie, Gestion…), à corriger dans la fiche, avec « Ranger par type ». Toutes les étiquettes Steam, avec recherche. Barre du haut lisible en petite fenêtre.",
+  "sha256": "c7504b17939f582891d7944f11a88ad99c51b6d939f35db1b7a0a2994b5e6c43",
+  "taille": 42442801,
+  "url": "https://aulit42369.fr/telechargements/ludotheque/ludotheque-maj-1.9.0.zip",
+  "signature": "k7b16wDRZrFLaTDbTgx5OByNLuMMDZKpAdVAPAfnTCRVAeChitUjI2QIEV8Lh0kIFY+fbIyKp42VGDrv9l8NDA=="
 }
